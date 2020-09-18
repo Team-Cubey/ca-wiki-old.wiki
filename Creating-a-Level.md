@@ -6,7 +6,7 @@ Cubey's Adventures uses a custom level format (.clf). It's recommended levels ar
 
 Each colour stands for a different tile. Magenta is Cubey, Black is a floor block, etc. You can see the [guidelines document](https://docs.google.com/document/d/1yPa1iL4WD7CvqIL9s276nnn-iGekfvl1NsqAHGqJY6I) for more info.
 
-First things first, you need a photo editing program. I recommend [paint.net](https://www.getpaint.net/), though you can use any of your choice. For example, one of our level creators use Krita.
+First things first, you need a photo editing program. I recommend [paint.net](https://www.getpaint.net/), though you can use any of your choice. For example, one of our level creators, Nyaxe, uses Krita.
 
 Go ahead and make a small document, don't worry, you can always crop this later. I'll be using paint.net for this tutorial.
 
